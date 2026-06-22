@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário!</title>
+
+    <link rel="stylesheet" href="nyc.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">✨ 29 de Junho</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#parabens">Parabéns</a></li>
+                <li><a href="#memorias">Memórias</a></li>
+                <li><a href="#surpresa">Surpresa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="secao">
+        <div class="conteudo-home">
+            <h1>Feliz Aniversário! 🎂</h1>
+            <p>Hoje é o dia da pessoa mais incrível do mundo!</p>
+            <a href="#parabens" class="btn">Abrir Surpresa</a>
+        </div>
+    </section>
+
+    <section id="parabens" class="secao">
+        <h2>Para minha Piquituchinha</h2>
+        <p>Hoje é o seu dia! Junho sempre traz essa data tão aguardada e cheia de motivos para comemorar. Criei este
+            espaço não apenas como um projeto, mas como uma forma de registrar o quanto você é importante. Que o seu
+            novo ano seja cheio de sorrisos, conquistas e momentos inesquecíveis.</p>
+    </section>
+
+    <section id="memorias" class="secao">
+        <h2>Nossas Memórias esse ano!</h2>
+        <p class="subtitulo">Alguns dos melhores capítulos da nossa história até aqui:</p>
+        <div class="grid-memorias">
+
+            <div class="card">
+                <div class="foto-container">
+                    <img src="20260106_200826.jpg" alt="Nossa Memória 1" class="foto-casal">
+                </div>
+                <h3>O Início de Tudo</h3>
+                <p>Aquele momento em que estavamos começando nosso novo momento de aprendizado e crescimento juntos.</p>
+            </div>
+
+            <div class="card">
+                <div class="foto-container">
+                    <img src="20260403_115858.jpg" alt="Nossa Memória 2" class="foto-casal">
+                </div>
+                <h3>Nosso primeiro grau</h3>
+                <p>Foi muito sofrido, mas conseguimos! OSS</p>
+            </div>
+
+            <div class="card">
+                <div class="foto-container">
+                    <img src="IMG-20260608-WA0071.jpg" alt="Nossa Memória 3" class="foto-casal">
+                </div>
+                <h3>Pós treino</h3>
+                <p>Um registro pós treino, onde somos felizes brincando no tatame.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="surpresa" class="secao">
+        <h2>Surpresa 🎁</h2>
+        <p class="subtitulo">Digite a senha para liberar a mensagem especial:</p>
+
+        <div class="container-form">
+            <div id="mensagem-sucesso" class="oculto"></div>
+
+            <form id="form-contato">
+                <div class="campo">
+                    <label for="chave-secreta">Senha:</label>
+                    <input type="text" id="chave-secreta" placeholder="Digite a senha aqui...">
+                </div>
+
+                <button type="submit" class="btn-enviar">Liberar Surpresa ✨</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>2026 - Feito com amor, eu te amo.</p>
+    </footer>
+
+    <script src="nyc.js"></script>
+</body>
+
+</html>
